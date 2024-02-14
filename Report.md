@@ -10,3 +10,13 @@ blah blah blah blah blah blah blah *blah*
 **blah**
 
 ***blah***  
+
+This is a simple list
+1. one
+2. Two
+3. Three
+
+This is a bullet points
+* one
+** Two
+*** Three
