@@ -18,5 +18,5 @@ This is a simple list
 
 This is a bullet points
 * one
-** Two
-*** Three
+* Two
+* Three
