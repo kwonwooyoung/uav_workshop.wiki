@@ -21,6 +21,6 @@ This is a bullet points
 * Two
 * Three
 
----python
+```python
 print("Hello World")
----
+```
